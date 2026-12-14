@@ -1,4 +1,20 @@
-site_name: My Docs
-site_url: https://victorpinero21.github.io/test/
+site_name: AWS 3-Tier Resilient Architecture
+site_url: https://victorpinero21.github.io/test2/
+repo_url: https://github.com/victorpinero21/test2
+
 theme:
   name: material
+  features:
+    - navigation.sections
+    - content.code.copy
+
+nav:
+  - Inicio: index.md
+  - CI/CD: ci-cd.md
+  - Arquitectura: arquitectura.md
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
