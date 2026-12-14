@@ -12,6 +12,7 @@ nav:
   - Inicio: index.md
   - CI/CD: ci-cd.md
   - Arquitectura: arquitectura.md
+  - Seguridad: seguridad.md
 markdown_extensions:
   - pymdownx.superfences:
       custom_fences:
