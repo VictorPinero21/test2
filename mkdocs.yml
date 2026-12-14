@@ -5,19 +5,25 @@ repo_url: https://github.com/victorpinero21/test2
 theme:
   name: material
   features:
+    - navigation.indexes     
     - navigation.sections
-    - navigation.indexes
-    - content.code.copy
+    - navigation.tabs        
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 nav:
   - Inicio: index.md
-  - CI/CD: ci-cd.md
-  - Arquitectura: arquitectura.md
+  - Enunciado: enunciado.md
   - Seguridad:
     - seguridad/index.md
-markdown_extensions:
-  - pymdownx.superfences:
-      custom_fences:
-        - name: mermaid
-          class: mermaid
-          format: !!python/name:pymdownx.superfences.fence_code_format
+    - Estado en HCP Terraform: seguridad/estado-terraform.md
+    - Credenciales dinámicas (OIDC): seguridad/credenciales-oidc.md
+    - CI y escaneo: seguridad/cicd-escaneo.md
