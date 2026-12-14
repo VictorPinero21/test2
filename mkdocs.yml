@@ -6,13 +6,15 @@ theme:
   name: material
   features:
     - navigation.sections
+    - navigation.indexes
     - content.code.copy
 
 nav:
   - Inicio: index.md
   - CI/CD: ci-cd.md
   - Arquitectura: arquitectura.md
-  - Seguridad: seguridad.md
+  - Seguridad:
+    - seguridad/index.md
 markdown_extensions:
   - pymdownx.superfences:
       custom_fences:

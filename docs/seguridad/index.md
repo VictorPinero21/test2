@@ -35,3 +35,6 @@ secretos, así que también es una superficie de ataque.
 - Aviso oficial: https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23
 - Microsoft Security: análisis del ataque
 - GitLab: lecciones de los incidentes de marzo 2026
+
+
+# Porque gestionamos el terraform.tfstate con HCP Terraform
